@@ -143,7 +143,7 @@ best‑lr‑per‑optimizer benchmarks. **If you have the compute, please help!*
   very welcome.
 
 **Contact**:  
-- GitHub Issues: [nacttch/TTA](https://github.com/nacttch/TTA/issues)  
+- GitHub Issues: [nactttch/TTA](https://github.com/nactttch/TTA/issues)  
 - Email: [nactch@gmail.com](mailto:nactch@gmail.com)
 
 ## Citation
@@ -153,12 +153,12 @@ will be added once a paper is available; for now, you can cite:
 
 ```bibtex
 @misc{TwoTimescaleAgree,
-  author = {nacttch},
+  author = {Ahmed},
   title = {TwoTimescaleAgree: Agreement-gated Two-Timescale Momentum Optimizer},
   year = {2025},
   publisher = {GitHub},
   journal = {GitHub repository},
-  howpublished = {\url{https://github.com/nacttch/TTA}}
+  howpublished = {\url{https://github.com/nactttch/TTA}}
 }
 ```
 
